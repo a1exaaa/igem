@@ -11,24 +11,21 @@
             box-sizing: border-box;
             font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
         }
-
         body {
             background-color: #f5f7fa;
             display: flex;
             justify-content: center;
             padding: 30px 20px;
         }
-
         .page {
             max-width: 1000px;
             width: 100%;
             background-color: #ffffff;
             border-radius: 32px;
             box-shadow: 0 20px 40px rgba(0,0,0,0.05), 0 8px 20px rgba(0,0,0,0.03);
-            padding: 28px 32px 0 32px;  /* 底部0，因为深色块自带边距 */
+            padding: 28px 32px 0 32px; /* 底部0，因为深色块自带边距 */
         }
-
-        /* 头部：logo + 右侧导航 */
+        /* 头部: logo + 右侧导航 */
         .header {
             display: flex;
             justify-content: space-between;
@@ -37,7 +34,6 @@
             flex-wrap: wrap;
             gap: 20px;
         }
-
         .logo-area {
             font-size: 1.8rem;
             font-weight: 600;
@@ -45,7 +41,7 @@
             letter-spacing: -0.5px;
         }
         .logo-area span {
-            background: #e2eaf1;
+            background: #2eaf10; /* 修正颜色值 */
             padding: 4px 12px;
             border-radius: 40px;
             font-size: 1rem;
@@ -53,7 +49,6 @@
             margin-left: 8px;
             color: #2c5778;
         }
-
         .nav-list {
             display: flex;
             list-style: none;
@@ -72,8 +67,7 @@
             color: #0077b6;
             border-bottom-color: #0077b6;
         }
-
-        /* 主要内容区标题 (iGEM竞赛) */
+        /* 主要内容区标题 (iGEM 竞赛) */
         .main-title {
             font-size: 2.6rem;
             font-weight: 700;
@@ -83,7 +77,6 @@
             border-left: 10px solid #6a994e;
             padding-left: 24px;
         }
-
         /* 上下两个板块公用样式 */
         .section-block {
             margin: 32px 0;
@@ -99,132 +92,87 @@
             font-size: 1.08rem;
             line-height: 1.7;
             color: #2d3f4e;
-            background-color: #f9fcff;
+            background-color: #f9fcff; /* 修正颜色值 */
             padding: 24px 28px;
             border-radius: 40px;
             border: 1px solid #e2eaf0;
         }
-
-        /* 上下两部分之间的虚线 (添加在第二个section之前，通过hr实现) */
+        /* 上下两部分之间的虚线（添加在第二个 section 之前，通过 hr 实现）*/
         .dash-divider {
             border: none;
             border-top: 2px dashed #b2c9d6;
             margin: 40px 0 30px 0;
         }
-
-        /* 深色联系块 (仿图片风格) */
+        /* 深色联系块（仿图片风格）*/
         .contact-block {
-            background-color: #1e2b36;   /* 深色背景 */
+            background-color: #1e2b36;
             color: #eaedf0;
             padding: 36px 32px;
-            border-radius: 40px 40px 0 0;  /* 贴合卡片底部 */
-            margin: 48px -32px 0 -32px;     /* 抵消.page的左右padding，实现全宽深色背景 */
+            border-radius: 40px 40px 0 0;
+            margin: 48px -32px 0 -32px; /* 抵消.page的左右padding，实现全宽深色背景 */
             border-bottom-left-radius: 0;
             border-bottom-right-radius: 0;
         }
-
         .contact-title {
             font-size: 2rem;
             font-weight: 600;
             margin-bottom: 28px;
             color: white;
         }
-
+        /* 联系块内部样式（补充） */
         .contact-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 40px 60px;
-            margin-bottom: 30px;
+            gap: 30px;
+            margin-bottom: 20px;
         }
-
         .contact-item {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
+            flex: 1 1 200px;
         }
-        .contact-item .label {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #a6c1d1;
+        .label {
+            display: block;
+            font-weight: 600;
+            color: #a0b8c9;
+            margin-bottom: 4px;
         }
-        .contact-item .value {
-            font-size: 1.2rem;
-            font-weight: 500;
-            color: white;
-            word-break: break-word;
-        }
-        .contact-item .value span {
-            color: #bed9e7;
-            font-weight: 300;
-            margin-left: 6px;
-        }
-
-        .address-line {
-            margin-top: 15px;
+        .value {
             font-size: 1.1rem;
-            color: #d0dee9;
-            border-top: 1px solid #3a4d5c;
-            padding-top: 22px;
+            color: white;
+        }
+        .value span {
+            color: #b0d0e0;
+        }
+        .address-line {
+            border-top: 1px solid #3a4d5e;
+            padding-top: 20px;
+            margin-top: 10px;
             display: flex;
             flex-wrap: wrap;
-            gap: 32px;
+            gap: 30px;
+            font-size: 0.95rem;
+            color: #c0d0dc;
         }
-
-        /* 底部版权 (仿CC协议) */
         .footer-license {
-            background-color: #1e2b36;
-            color: #a2b9c9;
-            padding: 18px 32px 24px 32px;
-            margin: 0 -32px -0 -32px;        /* 底部不留白 */
-            font-size: 0.9rem;
-            border-top: 1px solid #324857;
-            line-height: 1.6;
+            margin-top: 30px;
+            padding-bottom: 20px;
+            font-size: 0.85rem;
+            color: #5f7a8c;
+            text-align: center;
         }
-
         .footer-license a {
-            color: #c0d3e3;
-            text-decoration: underline;
-            text-underline-offset: 4px;
+            color: #2a7faa;
+            text-decoration: none;
         }
-
         .footer-license a:hover {
-            color: white;
-        }
-
-        /* 内容中的强调 */
-        .highlight {
-            background: #e5f0f7;
-            padding: 2px 8px;
-            border-radius: 20px;
-            font-weight: 500;
-            color: #004466;
-        }
-
-        /* 小响应 */
-        @media (max-width: 700px) {
-            .header {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-            .nav-list {
-                flex-wrap: wrap;
-                gap: 16px;
-            }
-            .contact-grid {
-                flex-direction: column;
-                gap: 24px;
-            }
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <div class="page">
-        <!-- 头部：logo + 右侧导航 (home,team,project,wetlab,hp) -->
+        <!-- 头部：logo + 右侧导航（home,team,project,wetlab,hp） -->
         <div class="header">
-            <div class="logo-area">
-                iGEM Hubu <span>Wuhan</span>
-            </div>
+            <div class="logo-area">iGEM Hubu <span>Wuhan</span></div>
             <ul class="nav-list">
                 <li>home</li>
                 <li>team</li>
@@ -234,17 +182,16 @@
             </ul>
         </div>
 
-        <!-- 最大一格：iGEM竞赛 (整体标题) -->
-        <div class="main-title">
-            iGEM 竞赛 · 麝香研究
-        </div>
+        <!-- 最大一格：iGEM竞赛（整体标题） -->
+        <div class="main-title">iGEM竞赛 · 麝香研究</div>
 
         <!-- 上一部分：麝香介绍 -->
         <section class="section-block">
             <h2 class="section-title">麝香介绍</h2>
             <div class="section-content">
-                <p>🐾 麝香是雄麝香囊中的干燥分泌物，传统中医认为其性温、味辛，具有<strong class="highlight">开窍醒神、活血通经、消肿止痛</strong>等功效。现代研究表明，麝香中含有麝香酮、降麝香酮、雄甾烷衍生物等多种活性成分，对中枢神经系统、心血管系统有显著的药理作用，同时具有抗炎、抗肿瘤的潜力。</p>
-                <p style="margin-top: 16px;">📌 由于天然麝香稀缺且涉及动物保护，我们致力于通过合成生物学方法，以微生物发酵生产麝香酮及其前体，实现可持续、无伤害的麝香替代方案。</p>
+                <p>麝香是雄麝香囊中的干燥分泌物，传统中医认为其性温、味辛，具有<strong class="highlight">开窍醒神、活血通经、消肿止痛</strong>等功效。现代研究表明，麝香中含有麝香酮、降麝香酮、雄甾烷衍生物等多种活性成分，对中枢神经系统、心血管系统有显著的药理作用，同时具有抗炎、抗肿瘤的潜力。</p>
+                <p>有<strong class="highlight">开窍醒神、活血通经、消肿止痛</strong>等功效。现代研究表明，麝香中含有麝香酮、降麝香酮、雄甾烷衍生物等多种活性成分，对中枢神经系统、心血管系统有显著的药理作用，同时具有抗炎、抗肿瘤的潜力。</p>
+                <p style="margin-top: 16px;">由于天然麝香稀缺且涉及动物保护，我们致力于通过合成生物学方法，以微生物发酵生产麝香酮及其前体，实现可持续、无伤害的麝香替代方案。</p>
             </div>
         </section>
 
@@ -255,14 +202,14 @@
         <section class="section-block">
             <h2 class="section-title">提取</h2>
             <div class="section-content">
-                <p>🔬 <strong>传统提取方式</strong>：过去主要采用“杀麝取香”，即猎杀雄性麝鹿直接割取香囊，干燥后获得整麝香。这种方法不仅残忍，而且导致麝鹿数量锐减，已被国家明令禁止。此外也有活体取香技术，但产量极低且对动物仍有伤害。</p>
-                <p style="margin-top: 20px;">🧪 <strong>我们准备</strong>：利用基因工程改造大肠杆菌或酵母，构建麝香酮生物合成途径——通过表达聚酮合酶、还原酶等关键酶，以葡萄糖为底物发酵生产麝香酮。同时优化发酵工艺，提高产量，并开发下游绿色提纯工艺，最终获得高纯度麝香酮，用于香水、医药等领域。</p>
+                <p><strong>传统提取方式</strong>：过去主要采用“杀麝取香”，即猎杀雄性麝鹿直接割取香囊，干燥后获得整麝香。这种方法不仅残忍，而且导致麝鹿数量锐减，已被国家明令禁止。此外也有活体取香技术，但产量极低且对动物仍有伤害。</p>
+                <p style="margin-top: 20px;"><strong>我们准备</strong>：利用基因工程改造大肠杆菌或酵母，构建麝香酮生物合成途径——通过表达聚酮合酶、还原酶等关键酶，以葡萄糖为底物发酵生产麝香酮。同时优化发酵工艺，提高产量，并开发下游绿色提纯工艺，最终获得高纯度麝香酮，用于香水、医药等领域。</p>
             </div>
         </section>
 
-        <!-- 深色联系块（仿图片Contact us样式） -->
+        <!-- 深色联系块（仿图片Contact us样式）-->
         <div class="contact-block">
-            <h3 class="contact-title">📬 Contact us</h3>
+            <h3 class="contact-title">Contact us</h3>
             <div class="contact-grid">
                 <div class="contact-item">
                     <span class="label">Email</span>
@@ -278,20 +225,20 @@
                 </div>
             </div>
             <div class="address-line">
-                <span>📍 Address : 123 Youyi Avenue, Wuhan, Hubei, China</span>
-                <span>📮 Postal Code : 430062</span>
+                <span>Address : 123 Youyi Avenue, Wuhan, Hubei, China</span>
+                <span>Postal Code : 430062</span>
             </div>
         </div>
 
         <!-- 底部版权信息，仿CC协议 -->
         <div class="footer-license">
-            © 2026 - Content on this site is licensed under a 
-            <a href="#">Creative Commons Attribution 4.0 International license</a>. 
-            The repository used to create this website is available at 
+            © 2026 - Content on this site is licensed under a
+            <a href="#">Creative Commons Attribution 4.0 International license</a>.
+            The repository used to create this website is available at
             <a href="#">gitlab.igem.org/2026/china-hubu-wuhan</a>.
         </div>
     </div>
     <!-- 所有链接仅示意，不可点击实际跳转 -->
 </body>
 </html>
-```
+
